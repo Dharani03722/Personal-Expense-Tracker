@@ -1,0 +1,65 @@
+[
+  {
+    "id": 2,
+    "amount": 25.0,
+    "category": "transport",
+    "date": "2026-12-15",
+    "note": "Bus pass"
+  },
+  {
+    "id": 3,
+    "amount": 8.75,
+    "category": "food",
+    "date": "2026-12-16",
+    "note": "Coffee"
+  },
+  {
+    "id": 4,
+    "amount": 12.5,
+    "category": "food",
+    "date": "2026-12-14",
+    "note": "Lunch"
+  },
+  {
+    "id": 5,
+    "amount": 25.0,
+    "category": "transport",
+    "date": "2026-12-14",
+    "note": "Bus pass"
+  },
+  {
+    "id": 6,
+    "amount": 8.75,
+    "category": "food",
+    "date": "2026-12-14",
+    "note": "Coffee"
+  },
+  {
+    "id": 7,
+    "amount": 12.5,
+    "category": "food",
+    "date": "2026-12-14",
+    "note": "lunch"
+  },
+  {
+    "id": 8,
+    "amount": 5.0,
+    "category": "coffee",
+    "date": "2026-12-14",
+    "note": "morning"
+  },
+  {
+    "id": 10,
+    "amount": 12.5,
+    "category": "food",
+    "date": "2026-12-14",
+    "note": "lunch"
+  },
+  {
+    "id": 11,
+    "amount": 25.0,
+    "category": "transport",
+    "date": "2026-12-14",
+    "note": "bus pass"
+  }
+]
